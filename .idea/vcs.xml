@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/library/currency-api" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/service/currency-aggregation-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/service/currency-pairs-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/service/currency-values-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/service/eureka-server" vcs="Git" />
+  </component>
+</project>
